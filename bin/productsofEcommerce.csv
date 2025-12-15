@@ -1,0 +1,21 @@
+S.NO,ProductName,PID,Price,Catageory,Avilable Quantity
+1,Headphones,P101,$25,Electronics,15
+2,Smartwatch,P102,$50,Electronics,25
+3,Power bank,P103,$20,Electronics,14
+4,Earbuds,P104,$12,Electronics,80
+5,Iphone17promax,P105,$10000,Electronics,16
+6,Macbook,P106,$10000,Electronics,24
+7,Samsung 25ultra,P107,$10000,Electronics,64
+8,Iphone17,P108,$8500,Electronics,22
+9,Portable speaker,P109,$20,Electronics,47
+10,Computer,P110,$20000,Electronics,43
+11,Wireless Mouse,P222,$25,Electronics,25
+12,RGB Mouse Pad,P111,$50,Electronics,16
+13,Tablet Stylus Pen,P112,$20,Electronics,41
+14,Fitness Band Strap,P113,$12,Electronics,58
+15,Camera,P114,$10000,Electronics,32
+16,Iphone 16promax,P115,$10000,Electronics,65
+17,S26Ultra,P116,$10000,Electronics,14
+18,GooglePixel10,P117,$8500,Electronics,98
+19,Screen Protector,P118,$20,Electronics,47
+20,Webcam,P119,$200,Electronics,22
